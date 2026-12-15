@@ -1,2 +1,5 @@
 /* The README already shows the logo at the top of the home page */
 .page-header:has(> h1#geoversa) > img.logo { display: none; }
+
+/* Dark theme: plain code blocks keep the light theme's dark teal text; use the body colour instead */
+[data-bs-theme="dark"] pre code { color: var(--bs-body-color); }
