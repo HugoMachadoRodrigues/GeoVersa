@@ -49,3 +49,6 @@ wadoux_extract.txt
 cran_submission/
 .positai
 *.tar.gz
+
+# pkgdown site (built by GitHub Actions)
+_site/

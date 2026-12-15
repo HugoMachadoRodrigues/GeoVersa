@@ -1,0 +1,42 @@
+url: https://hugomachadorodrigues.github.io/GeoVersa/
+
+destination: _site
+
+template:
+  bootstrap: 5
+  opengraph:
+    image:
+      src: man/figures/logo.png
+      alt: "GeoVersa package logo"
+    twitter:
+      creator: "@Hugo_MRodrigues"
+      card: summary_large_image
+
+home:
+  title: "GeoVersa: design-based residual-correction forests for digital soil mapping"
+  description: >
+    DB-TARF augments a random forest with a cross-fitted residual correction
+    (residual forests, ordinary kriging, recalibration) and design-based
+    conformal prediction intervals, evaluated under the design-based
+    paradigm of Wadoux et al. (2021).
+  image: man/figures/logo.png
+  image-alt: GeoVersa hex sticker
+
+authors:
+  Hugo Rodrigues:
+    href: https://orcid.org/0000-0002-8070-8126
+
+navbar:
+  structure:
+    left:  [intro, reference, news]
+    right: [search, github]
+  components:
+    github:
+      icon: fab fa-github
+      href: https://github.com/HugoMachadoRodrigues/GeoVersa
+      aria-label: GitHub
+
+reference:
+  - title: "DB-TARF"
+    desc: "Train the design-based residual-correction forest and predict with conformal intervals"
+    contents: [dbtarf_train_predict]

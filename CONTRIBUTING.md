@@ -33,4 +33,4 @@ When you add a new model family or benchmark runner, document:
 
 ## Toward a package
 
-As stable components emerge, they should be migrated from `code/` into package-style structure. The roadmap is described in [docs/package-roadmap.md](C:/Users/rodrigues.h/OneDrive/Deep%20Kriging/docs/package-roadmap.md).
+As stable components emerge, they should be migrated from `code/` into package-style structure. The roadmap is described in [docs/package-roadmap.md](https://github.com/HugoMachadoRodrigues/GeoVersa/blob/main/docs/package-roadmap.md).

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo/GeoVersa%20Logo.png" alt="GeoVersa logo" width="280">
+<img src="man/figures/logo.png" alt="GeoVersa logo" width="200">
 
 # GeoVersa
 
@@ -9,7 +9,7 @@
 [![CRAN status](https://www.r-pkg.org/badges/version/GeoVersa)](https://CRAN.R-project.org/package=GeoVersa)
 [![R >= 4.2](https://img.shields.io/badge/R-%E2%89%A54.2-276DC3?logo=r&logoColor=white)](https://cran.r-project.org/)
 [![torch](https://img.shields.io/badge/torch-lantern-EE4C2C?logo=pytorch&logoColor=white)](https://torch.mlverse.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/HugoMachadoRodrigues/GeoVersa/blob/main/LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19380534.svg)](https://doi.org/10.5281/zenodo.19380534)
 [![Pedometrics](https://img.shields.io/badge/domain-Pedometrics%20%7C%20DSM-2e8b57)](https://www.pedometrics.org/)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--8070--8126-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-8070-8126)
@@ -671,7 +671,7 @@ p = 0.36) and this is **not** an ordering in spatial stress — random 10-fold C
 is the least spatially demanding of the four. BLOOCV is excluded by cost.
 
 Full method, honest caveats, reproduction commands and paired statistics:
-[`docs/dbtarf_wadoux_validation.md`](docs/dbtarf_wadoux_validation.md).
+[`docs/dbtarf_wadoux_validation.md`](https://github.com/HugoMachadoRodrigues/GeoVersa/blob/main/docs/dbtarf_wadoux_validation.md).
 
 ### The deep backbone does not beat RF
 

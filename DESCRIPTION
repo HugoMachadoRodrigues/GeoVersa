@@ -10,6 +10,9 @@ Description: Implements DB-TARF (Design-Based Targeted Adaptive Residual
     cross-fitted, out-of-fold-selected residual correction (residual forests,
     ordinary kriging, recalibration), together with design-based conformal
     prediction intervals.
+URL: https://hugomachadorodrigues.github.io/GeoVersa/,
+    https://github.com/HugoMachadoRodrigues/GeoVersa
+BugReports: https://github.com/HugoMachadoRodrigues/GeoVersa/issues
 License: MIT + file LICENSE
 Encoding: UTF-8
 Imports:
