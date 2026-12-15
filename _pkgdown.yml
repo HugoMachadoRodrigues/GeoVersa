@@ -3,6 +3,10 @@ url: https://hugomachadorodrigues.github.io/GeoVersa/
 destination: _site
 
 template:
+  light-switch: true
+  includes:
+    # The site has its own light and dark themes; ask Dark Reader not to re-colour it
+    in_header: <meta name="darkreader-lock">
   bootstrap: 5
   opengraph:
     image:
@@ -29,7 +33,7 @@ authors:
 navbar:
   structure:
     left:  [intro, reference, news]
-    right: [search, github]
+    right: [search, github, lightswitch]
   components:
     github:
       icon: fab fa-github
